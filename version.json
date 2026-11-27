@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.14",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.14/PD-Auto-Footage-v0.8.14-protected.zip",
-  "changelog": "🎬 ข้ามสร้างภาพใช้ได้ในโหมด Merge แล้ว (เท่า PD App) — เปิดสวิตช์ 🎬 ข้ามสร้างภาพ แล้วเลือก Merge ฉากที่โชว์สินค้าจะใช้รูปสินค้าเป็นภาพแรก ไม่เจนภาพใหม่ (ประหยัดเครดิต + เร็วขึ้น) · ฉากที่ไม่โชว์สินค้าสร้างภาพตามเดิม · ช่วงข้ามสร้างภาพสั่ง Flow ตรงแบบ PD App · ได้คลิป 720p",
+  "latest": "0.8.15",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.15/PD-Auto-Footage-v0.8.15-protected.zip",
+  "changelog": "🤖 แก้ Merge สั่งแนวตั้งได้แนวนอน — Flow เปลี่ยนปุ่ม Agent ทำให้บอทปิด Agent ให้ไม่ได้ (Agent เจนเองด้วยค่าเริ่มต้น 16:9) · ตอนนี้บอทปิด Agent ให้ก่อนเริ่มแล้ว",
   "versions": [
+    {
+      "version": "0.8.15",
+      "date": "2026-11-27",
+      "changelog": "🤖 แก้ Merge สั่งแนวตั้งได้แนวนอน — Flow เปลี่ยนปุ่ม Agent ทำให้บอทปิด Agent ให้ไม่ได้ (Agent เจนเองด้วยค่าเริ่มต้น 16:9) · ตอนนี้บอทปิด Agent ให้ก่อนเริ่มแล้ว",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.15/PD-Auto-Footage-v0.8.15-protected.zip"
+    },
     {
       "version": "0.8.14",
       "date": "2026-11-19",
@@ -170,5 +176,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-11-19"
+  "releaseDate": "2026-11-27"
 }
