@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.15",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.15/PD-Auto-Footage-v0.8.15-protected.zip",
-  "changelog": "🤖 แก้ Merge สั่งแนวตั้งได้แนวนอน — Flow เปลี่ยนปุ่ม Agent ทำให้บอทปิด Agent ให้ไม่ได้ (Agent เจนเองด้วยค่าเริ่มต้น 16:9) · ตอนนี้บอทปิด Agent ให้ก่อนเริ่มแล้ว",
+  "latest": "0.8.16",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.16/PD-Auto-Footage-v0.8.16-protected.zip",
+  "changelog": "🪦 แก้เจนวิดีโอ Express ไม่ได้ (Google ตอบ [5]) — Google ถอด Omni 1.1 Flash / Veo 3.1 Fast / Quality ออกจาก Flow แล้ว · บอทแปลงให้อัตโนมัติ: Omni Flash → Omni 1.2 Flash (ความยาวเท่าเดิม) · Veo Fast/Quality → Veo 3.1 Lite",
   "versions": [
+    {
+      "version": "0.8.16",
+      "date": "2026-12-09",
+      "changelog": "🪦 แก้เจนวิดีโอ Express ไม่ได้ (Google ตอบ [5]) — Google ถอด Omni 1.1 Flash / Veo 3.1 Fast / Quality ออกจาก Flow แล้ว · บอทแปลงให้อัตโนมัติ: Omni Flash → Omni 1.2 Flash (ความยาวเท่าเดิม) · Veo Fast/Quality → Veo 3.1 Lite",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.16/PD-Auto-Footage-v0.8.16-protected.zip"
+    },
     {
       "version": "0.8.15",
       "date": "2026-11-27",
@@ -176,5 +182,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-11-27"
+  "releaseDate": "2026-12-09"
 }
