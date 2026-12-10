@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.18",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.18/PD-Auto-Footage-v0.8.18-protected.zip",
-  "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
+  "latest": "0.8.19",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.19/PD-Auto-Footage-v0.8.19-protected.zip",
+  "changelog": "🔑 ดึงสินค้าจากตะกร้า TikTok ตอนยังไม่ล็อกอิน → บอกชัดว่าต้องล็อกอินก่อน + เปิดแท็บล็อกอินให้ (เดิมขึ้น error งงๆ) · หน้า TikTok Studio ค้างจากก่อนอัปเดต → รีโหลดแล้วลองใหม่ให้เอง",
   "versions": [
+    {
+      "version": "0.8.19",
+      "date": "2026-12-10",
+      "changelog": "🔑 ดึงสินค้าจากตะกร้า TikTok ตอนยังไม่ล็อกอิน → บอกชัดว่าต้องล็อกอินก่อน + เปิดแท็บล็อกอินให้ (เดิมขึ้น error งงๆ) · หน้า TikTok Studio ค้างจากก่อนอัปเดต → รีโหลดแล้วลองใหม่ให้เอง",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.19/PD-Auto-Footage-v0.8.19-protected.zip"
+    },
     {
       "version": "0.8.18",
       "date": "2026-12-10",
