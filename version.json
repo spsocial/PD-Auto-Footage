@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.19",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.19/PD-Auto-Footage-v0.8.19-protected.zip",
-  "changelog": "🔑 ดึงสินค้าจากตะกร้า TikTok ตอนยังไม่ล็อกอิน → บอกชัดว่าต้องล็อกอินก่อน + เปิดแท็บล็อกอินให้ (เดิมขึ้น error งงๆ) · หน้า TikTok Studio ค้างจากก่อนอัปเดต → รีโหลดแล้วลองใหม่ให้เอง",
+  "latest": "0.8.20",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.20/PD-Auto-Footage-v0.8.20-protected.zip",
+  "changelog": "🍌 สร้างภาพไม่ผ่าน \"บัญชี Flow นี้ไม่มีสิทธิ์ใช้โมเดล/ฟีเจอร์นี้ (code 7)\" — บัญชีที่ไม่ใช่ Ultra ใช้ Nano Banana Pro ไม่ได้ ตอนนี้บอทสลับไปใช้ Nano Banana 2.1 ให้อัตโนมัติ งานไม่เฟล",
   "versions": [
+    {
+      "version": "0.8.20",
+      "date": "2026-12-10",
+      "changelog": "🍌 สร้างภาพไม่ผ่าน \"บัญชี Flow นี้ไม่มีสิทธิ์ใช้โมเดล/ฟีเจอร์นี้ (code 7)\" — บัญชีที่ไม่ใช่ Ultra ใช้ Nano Banana Pro ไม่ได้ ตอนนี้บอทสลับไปใช้ Nano Banana 2.1 ให้อัตโนมัติ งานไม่เฟล",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.20/PD-Auto-Footage-v0.8.20-protected.zip"
+    },
     {
       "version": "0.8.19",
       "date": "2026-12-10",
