@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.17",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.17/PD-Auto-Footage-v0.8.17-protected.zip",
-  "changelog": "🎬 อัปเดตโมเดล Flow ล่าสุด — ซ่อนโมเดลที่ Google ถอดแล้ว (Omni 1.1 Flash · Veo 3.1 Fast/Quality · Imagen 4) · โหมด Merge เลือกโมเดลภาพ Nano Banana 2.1 ตามเมนู Flow ใหม่ · ℹ️ Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำใช้ Nano Banana 2.1",
+  "latest": "0.8.18",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.18/PD-Auto-Footage-v0.8.18-protected.zip",
+  "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
   "versions": [
+    {
+      "version": "0.8.18",
+      "date": "2026-12-10",
+      "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.18/PD-Auto-Footage-v0.8.18-protected.zip"
+    },
     {
       "version": "0.8.17",
       "date": "2026-12-10",
