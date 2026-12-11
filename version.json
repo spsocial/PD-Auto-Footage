@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.20",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.20/PD-Auto-Footage-v0.8.20-protected.zip",
-  "changelog": "🍌 สร้างภาพไม่ผ่าน \"บัญชี Flow นี้ไม่มีสิทธิ์ใช้โมเดล/ฟีเจอร์นี้ (code 7)\" — บัญชีที่ไม่ใช่ Ultra ใช้ Nano Banana Pro ไม่ได้ ตอนนี้บอทสลับไปใช้ Nano Banana 2.1 ให้อัตโนมัติ งานไม่เฟล",
+  "latest": "0.8.21",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.21/PD-Auto-Footage-v0.8.21-protected.zip",
+  "changelog": "🤖 โหมด Merge: ถ้า Flow Agent เปิดขึ้นมาระหว่างทำงาน (หน้า Flow ขึ้นแชท Agent ให้กดอนุมัติเอง / ไม่เจอตัวเลือก 9:16 · 720p · 10 วิ) ตอนนี้บอทปิด Agent ให้เองทุกครั้งก่อนตั้งค่าและพิมพ์พรอมต์",
   "versions": [
+    {
+      "version": "0.8.21",
+      "date": "2026-12-11",
+      "changelog": "🤖 โหมด Merge: ถ้า Flow Agent เปิดขึ้นมาระหว่างทำงาน (หน้า Flow ขึ้นแชท Agent ให้กดอนุมัติเอง / ไม่เจอตัวเลือก 9:16 · 720p · 10 วิ) ตอนนี้บอทปิด Agent ให้เองทุกครั้งก่อนตั้งค่าและพิมพ์พรอมต์",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.21/PD-Auto-Footage-v0.8.21-protected.zip"
+    },
     {
       "version": "0.8.20",
       "date": "2026-12-10",
@@ -206,5 +212,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-12-10"
+  "releaseDate": "2026-12-11"
 }
