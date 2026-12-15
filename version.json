@@ -1,67 +1,13 @@
 {
-  "latest": "0.8.25",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.25/PD-Auto-Footage-v0.8.25-protected.zip",
-  "changelog": "🩹 Merge บน Flow หน้าใหม่: สลับเป็นโหมดวิดีโอก่อนเลือก Ingredients (เดิม Flow สร้างรูปแทนคลิป แล้วรอวิดีโอจนหมดเวลา) + ปิดเมนูตั้งค่าให้สนิท (เดิมค้างเปิด ทำให้อัปรูปอ้างอิงไม่ติด)",
+  "latest": "0.8.26",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.26/PD-Auto-Footage-v0.8.26-protected.zip",
+  "changelog": "🆕 Merge รองรับหน้า Flow ใหม่ (กล่องพิมพ์ของ Agent) — เลือกเจนตรง /image /video ให้เอง · บัญชีไม่มีรุ่นฟรีแจ้งชัด",
   "versions": [
     {
-      "version": "0.8.25",
-      "date": "2026-12-15",
-      "changelog": "🩹 Merge บน Flow หน้าใหม่: สลับเป็นโหมดวิดีโอก่อนเลือก Ingredients (เดิม Flow สร้างรูปแทนคลิป แล้วรอวิดีโอจนหมดเวลา) + ปิดเมนูตั้งค่าให้สนิท (เดิมค้างเปิด ทำให้อัปรูปอ้างอิงไม่ติด)",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.25/PD-Auto-Footage-v0.8.25-protected.zip"
-    },
-    {
-      "version": "0.8.24",
-      "date": "2026-12-15",
-      "changelog": "🗂️ Merge รองรับหน้า Flow ใหม่: Flow บางบัญชีเปิด Agent เป็นแผงด้านขวา ทำให้ตั้งค่าไม่ติด (สัดส่วน 9:16 ไม่ติด · หาโมเดลภาพไม่เจอ) → บอทปิดแผง+ปิด Agent ให้อัตโนมัติก่อนตั้งค่า",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.24/PD-Auto-Footage-v0.8.24-protected.zip"
-    },
-    {
-      "version": "0.8.23",
-      "date": "2026-12-15",
-      "changelog": "🩹 แก้เจนภาพไม่ได้ (\"ไม่พบ URL ภาพในผลลัพธ์\") หลัง Flow เปลี่ยนที่อยู่ลิงก์ภาพ — ภาพกลับมาขนาดเต็มตามปกติ",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.23/PD-Auto-Footage-v0.8.23-protected.zip"
-    },
-    {
-      "version": "0.8.22",
-      "date": "2026-12-14",
-      "changelog": "📐 โหมด Merge: Flow เปลี่ยนเมนูสัดส่วนของโหมดภาพ ทำให้ขึ้น 'ไม่เจอตัวเลือก สัดส่วน 9:16' และภาพออกผิดสัดส่วน → แก้แล้ว · 🧩 แนบรูปสินค้าไม่ครบ (แนบ 1/2 ใบ) ภาพไม่ตรงสินค้า → บอทรอรูปขึ้นและแนบซ้ำใบที่หลุด",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.22/PD-Auto-Footage-v0.8.22-protected.zip"
-    },
-    {
-      "version": "0.8.21",
-      "date": "2026-12-11",
-      "changelog": "🤖 โหมด Merge: ถ้า Flow Agent เปิดขึ้นมาระหว่างทำงาน (หน้า Flow ขึ้นแชท Agent ให้กดอนุมัติเอง / ไม่เจอตัวเลือก 9:16 · 720p · 10 วิ) ตอนนี้บอทปิด Agent ให้เองทุกครั้งก่อนตั้งค่าและพิมพ์พรอมต์",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.21/PD-Auto-Footage-v0.8.21-protected.zip"
-    },
-    {
-      "version": "0.8.20",
-      "date": "2026-12-10",
-      "changelog": "🍌 สร้างภาพไม่ผ่าน \"บัญชี Flow นี้ไม่มีสิทธิ์ใช้โมเดล/ฟีเจอร์นี้ (code 7)\" — บัญชีที่ไม่ใช่ Ultra ใช้ Nano Banana Pro ไม่ได้ ตอนนี้บอทสลับไปใช้ Nano Banana 2.1 ให้อัตโนมัติ งานไม่เฟล",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.20/PD-Auto-Footage-v0.8.20-protected.zip"
-    },
-    {
-      "version": "0.8.19",
-      "date": "2026-12-10",
-      "changelog": "🔑 ดึงสินค้าจากตะกร้า TikTok ตอนยังไม่ล็อกอิน → บอกชัดว่าต้องล็อกอินก่อน + เปิดแท็บล็อกอินให้ (เดิมขึ้น error งงๆ) · หน้า TikTok Studio ค้างจากก่อนอัปเดต → รีโหลดแล้วลองใหม่ให้เอง",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.19/PD-Auto-Footage-v0.8.19-protected.zip"
-    },
-    {
-      "version": "0.8.18",
-      "date": "2026-12-10",
-      "changelog": "🍌 ถ้าโมเดลภาพที่เลือกถูก Google ถอดออกจาก Flow (เช่น Nano Banana Pro ที่จะถูกถอด 22 ธ.ค.) บอทสลับไปใช้ Nano Banana 2.1 (0 เครดิต) ให้อัตโนมัติ งานไม่เฟล",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.18/PD-Auto-Footage-v0.8.18-protected.zip"
-    },
-    {
-      "version": "0.8.17",
-      "date": "2026-12-10",
-      "changelog": "🎬 อัปเดตโมเดล Flow ล่าสุด — ซ่อนโมเดลที่ Google ถอดแล้ว (Omni 1.1 Flash · Veo 3.1 Fast/Quality · Imagen 4) · โหมด Merge เลือกโมเดลภาพ Nano Banana 2.1 ตามเมนู Flow ใหม่ · ℹ️ Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำใช้ Nano Banana 2.1",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.17/PD-Auto-Footage-v0.8.17-protected.zip"
-    },
-    {
-      "version": "0.8.16",
-      "date": "2026-12-09",
-      "changelog": "🪦 แก้เจนวิดีโอ Express ไม่ได้ (Google ตอบ [5]) — Google ถอด Omni 1.1 Flash / Veo 3.1 Fast / Quality ออกจาก Flow แล้ว · บอทแปลงให้อัตโนมัติ: Omni Flash → Omni 1.2 Flash (ความยาวเท่าเดิม) · Veo Fast/Quality → Veo 3.1 Lite",
-      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.16/PD-Auto-Footage-v0.8.16-protected.zip"
+      "version": "0.8.26",
+      "date": "2026-12-16",
+      "changelog": "🆕 Merge รองรับหน้า Flow ใหม่ (กล่องพิมพ์ของ Agent) — เลือกเจนตรง /image /video ให้เอง · บัญชีไม่มีรุ่นฟรีแจ้งชัด",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.26/PD-Auto-Footage-v0.8.26-protected.zip"
     },
     {
       "version": "0.8.15",
@@ -236,5 +182,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-12-15"
+  "releaseDate": "2026-12-16"
 }
