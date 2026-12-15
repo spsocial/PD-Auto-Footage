@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.23",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.23/PD-Auto-Footage-v0.8.23-protected.zip",
-  "changelog": "🩹 แก้เจนภาพไม่ได้ (\"ไม่พบ URL ภาพในผลลัพธ์\") หลัง Flow เปลี่ยนที่อยู่ลิงก์ภาพ — ภาพกลับมาขนาดเต็มตามปกติ",
+  "latest": "0.8.24",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.24/PD-Auto-Footage-v0.8.24-protected.zip",
+  "changelog": "🗂️ Merge รองรับหน้า Flow ใหม่: Flow บางบัญชีเปิด Agent เป็นแผงด้านขวา ทำให้ตั้งค่าไม่ติด (สัดส่วน 9:16 ไม่ติด · หาโมเดลภาพไม่เจอ) → บอทปิดแผง+ปิด Agent ให้อัตโนมัติก่อนตั้งค่า",
   "versions": [
+    {
+      "version": "0.8.24",
+      "date": "2026-12-15",
+      "changelog": "🗂️ Merge รองรับหน้า Flow ใหม่: Flow บางบัญชีเปิด Agent เป็นแผงด้านขวา ทำให้ตั้งค่าไม่ติด (สัดส่วน 9:16 ไม่ติด · หาโมเดลภาพไม่เจอ) → บอทปิดแผง+ปิด Agent ให้อัตโนมัติก่อนตั้งค่า",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.24/PD-Auto-Footage-v0.8.24-protected.zip"
+    },
     {
       "version": "0.8.23",
       "date": "2026-12-15",
