@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.24",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.24/PD-Auto-Footage-v0.8.24-protected.zip",
-  "changelog": "🗂️ Merge รองรับหน้า Flow ใหม่: Flow บางบัญชีเปิด Agent เป็นแผงด้านขวา ทำให้ตั้งค่าไม่ติด (สัดส่วน 9:16 ไม่ติด · หาโมเดลภาพไม่เจอ) → บอทปิดแผง+ปิด Agent ให้อัตโนมัติก่อนตั้งค่า",
+  "latest": "0.8.25",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.25/PD-Auto-Footage-v0.8.25-protected.zip",
+  "changelog": "🩹 Merge บน Flow หน้าใหม่: สลับเป็นโหมดวิดีโอก่อนเลือก Ingredients (เดิม Flow สร้างรูปแทนคลิป แล้วรอวิดีโอจนหมดเวลา) + ปิดเมนูตั้งค่าให้สนิท (เดิมค้างเปิด ทำให้อัปรูปอ้างอิงไม่ติด)",
   "versions": [
+    {
+      "version": "0.8.25",
+      "date": "2026-12-15",
+      "changelog": "🩹 Merge บน Flow หน้าใหม่: สลับเป็นโหมดวิดีโอก่อนเลือก Ingredients (เดิม Flow สร้างรูปแทนคลิป แล้วรอวิดีโอจนหมดเวลา) + ปิดเมนูตั้งค่าให้สนิท (เดิมค้างเปิด ทำให้อัปรูปอ้างอิงไม่ติด)",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.25/PD-Auto-Footage-v0.8.25-protected.zip"
+    },
     {
       "version": "0.8.24",
       "date": "2026-12-15",
