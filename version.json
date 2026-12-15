@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.22",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.22/PD-Auto-Footage-v0.8.22-protected.zip",
-  "changelog": "📐 โหมด Merge: Flow เปลี่ยนเมนูสัดส่วนของโหมดภาพ ทำให้ขึ้น 'ไม่เจอตัวเลือก สัดส่วน 9:16' และภาพออกผิดสัดส่วน → แก้แล้ว · 🧩 แนบรูปสินค้าไม่ครบ (แนบ 1/2 ใบ) ภาพไม่ตรงสินค้า → บอทรอรูปขึ้นและแนบซ้ำใบที่หลุด",
+  "latest": "0.8.23",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.23/PD-Auto-Footage-v0.8.23-protected.zip",
+  "changelog": "🩹 แก้เจนภาพไม่ได้ (\"ไม่พบ URL ภาพในผลลัพธ์\") หลัง Flow เปลี่ยนที่อยู่ลิงก์ภาพ — ภาพกลับมาขนาดเต็มตามปกติ",
   "versions": [
+    {
+      "version": "0.8.23",
+      "date": "2026-12-15",
+      "changelog": "🩹 แก้เจนภาพไม่ได้ (\"ไม่พบ URL ภาพในผลลัพธ์\") หลัง Flow เปลี่ยนที่อยู่ลิงก์ภาพ — ภาพกลับมาขนาดเต็มตามปกติ",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.23/PD-Auto-Footage-v0.8.23-protected.zip"
+    },
     {
       "version": "0.8.22",
       "date": "2026-12-14",
@@ -218,5 +224,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-12-14"
+  "releaseDate": "2026-12-15"
 }
