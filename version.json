@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.29",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.29/PD-Auto-Footage-v0.8.29-protected.zip",
-  "changelog": "🩹 Merge ค้าง 'ไม่เจอปุ่มเมนูบนการ์ด' บนโปรเจ็ค Flow หน้าแชทใหม่ (การ์ดไม่มีปุ่ม ⋮ แล้ว) — ตอนนี้เปิดเมนู Animate/ดาวน์โหลดด้วยคลิกขวาแทนให้อัตโนมัติ",
+  "latest": "0.8.30",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.30/PD-Auto-Footage-v0.8.30-protected.zip",
+  "changelog": "⛔ บัญชี Flow ที่ไม่มีโมเดลที่เลือก (code 7 · เช่น โมเดลฟรี Veo Lite มีเฉพาะ Google AI Pro/Ultra) — โหมด Express หยุดทันทีพร้อมบอกสาเหตุ ไม่ลองซ้ำให้เสียเวลา",
   "versions": [
+    {
+      "version": "0.8.30",
+      "date": "2026-12-17",
+      "changelog": "⛔ บัญชี Flow ที่ไม่มีโมเดลที่เลือก (code 7 · เช่น โมเดลฟรี Veo Lite มีเฉพาะ Google AI Pro/Ultra) — โหมด Express หยุดทันทีพร้อมบอกสาเหตุ ไม่ลองซ้ำให้เสียเวลา",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.30/PD-Auto-Footage-v0.8.30-protected.zip"
+    },
     {
       "version": "0.8.29",
       "date": "2026-12-17",
