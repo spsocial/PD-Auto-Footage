@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.27",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.27/PD-Auto-Footage-v0.8.27-protected.zip",
-  "changelog": "🩹 Merge 'รอภาพไม่ขึ้นภายในเวลา' เมื่อบัญชีไม่มีโมเดลภาพที่เลือก (เช่น Nano Banana Pro) — เมนูไม่ค้างแล้ว + ใช้ Nano Banana 3 แทนอัตโนมัติ",
+  "latest": "0.8.28",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.28/PD-Auto-Footage-v0.8.28-protected.zip",
+  "changelog": "🩹 แก้โพสต์/ตั้งเวลา TikTok ไม่ไป: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'เนื้อหาที่สร้างโดย AI' (หน้า TikTok ภาษาไทย) ทำให้ TikTok บังคับเลือกแบรนด์ก่อน",
   "versions": [
+    {
+      "version": "0.8.28",
+      "date": "2026-12-16",
+      "changelog": "🩹 แก้โพสต์/ตั้งเวลา TikTok ไม่ไป: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'เนื้อหาที่สร้างโดย AI' (หน้า TikTok ภาษาไทย) ทำให้ TikTok บังคับเลือกแบรนด์ก่อน",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.28/PD-Auto-Footage-v0.8.28-protected.zip"
+    },
     {
       "version": "0.8.27",
       "date": "2026-12-16",
