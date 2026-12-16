@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.28",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.28/PD-Auto-Footage-v0.8.28-protected.zip",
-  "changelog": "🩹 แก้โพสต์/ตั้งเวลา TikTok ไม่ไป: บอทไปเปิดสวิตช์ 'เผยแพร่เนื้อหาโพสต์' แทน 'เนื้อหาที่สร้างโดย AI' (หน้า TikTok ภาษาไทย) ทำให้ TikTok บังคับเลือกแบรนด์ก่อน",
+  "latest": "0.8.29",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.29/PD-Auto-Footage-v0.8.29-protected.zip",
+  "changelog": "🩹 Merge ค้าง 'ไม่เจอปุ่มเมนูบนการ์ด' บนโปรเจ็ค Flow หน้าแชทใหม่ (การ์ดไม่มีปุ่ม ⋮ แล้ว) — ตอนนี้เปิดเมนู Animate/ดาวน์โหลดด้วยคลิกขวาแทนให้อัตโนมัติ",
   "versions": [
+    {
+      "version": "0.8.29",
+      "date": "2026-12-17",
+      "changelog": "🩹 Merge ค้าง 'ไม่เจอปุ่มเมนูบนการ์ด' บนโปรเจ็ค Flow หน้าแชทใหม่ (การ์ดไม่มีปุ่ม ⋮ แล้ว) — ตอนนี้เปิดเมนู Animate/ดาวน์โหลดด้วยคลิกขวาแทนให้อัตโนมัติ",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.29/PD-Auto-Footage-v0.8.29-protected.zip"
+    },
     {
       "version": "0.8.28",
       "date": "2026-12-16",
@@ -194,5 +200,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-12-16"
+  "releaseDate": "2026-12-17"
 }
