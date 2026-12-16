@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.26",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.26/PD-Auto-Footage-v0.8.26-protected.zip",
-  "changelog": "🆕 Merge รองรับหน้า Flow ใหม่ (กล่องพิมพ์ของ Agent) — เลือกเจนตรง /image /video ให้เอง · บัญชีไม่มีรุ่นฟรีแจ้งชัด",
+  "latest": "0.8.27",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.27/PD-Auto-Footage-v0.8.27-protected.zip",
+  "changelog": "🩹 Merge 'รอภาพไม่ขึ้นภายในเวลา' เมื่อบัญชีไม่มีโมเดลภาพที่เลือก (เช่น Nano Banana Pro) — เมนูไม่ค้างแล้ว + ใช้ Nano Banana 3 แทนอัตโนมัติ",
   "versions": [
+    {
+      "version": "0.8.27",
+      "date": "2026-12-16",
+      "changelog": "🩹 Merge 'รอภาพไม่ขึ้นภายในเวลา' เมื่อบัญชีไม่มีโมเดลภาพที่เลือก (เช่น Nano Banana Pro) — เมนูไม่ค้างแล้ว + ใช้ Nano Banana 3 แทนอัตโนมัติ",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.27/PD-Auto-Footage-v0.8.27-protected.zip"
+    },
     {
       "version": "0.8.26",
       "date": "2026-12-16",
