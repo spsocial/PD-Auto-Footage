@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.30",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.30/PD-Auto-Footage-v0.8.30-protected.zip",
-  "changelog": "⛔ บัญชี Flow ที่ไม่มีโมเดลที่เลือก (code 7 · เช่น โมเดลฟรี Veo Lite มีเฉพาะ Google AI Pro/Ultra) — โหมด Express หยุดทันทีพร้อมบอกสาเหตุ ไม่ลองซ้ำให้เสียเวลา",
+  "latest": "0.8.31",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.31/PD-Auto-Footage-v0.8.31-protected.zip",
+  "changelog": "🍌 เพิ่มโมเดลภาพ Nano Banana 3 (ตัวใหม่ล่าสุดของ Google) — เลือกได้ทั้ง Express และ Merge · Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำสลับมาใช้ Nano Banana 3",
   "versions": [
+    {
+      "version": "0.8.31",
+      "date": "2026-12-17",
+      "changelog": "🍌 เพิ่มโมเดลภาพ Nano Banana 3 (ตัวใหม่ล่าสุดของ Google) — เลือกได้ทั้ง Express และ Merge · Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำสลับมาใช้ Nano Banana 3",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.31/PD-Auto-Footage-v0.8.31-protected.zip"
+    },
     {
       "version": "0.8.30",
       "date": "2026-12-17",
