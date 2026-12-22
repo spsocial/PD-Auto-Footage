@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.31",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.31/PD-Auto-Footage-v0.8.31-protected.zip",
-  "changelog": "🍌 เพิ่มโมเดลภาพ Nano Banana 3 (ตัวใหม่ล่าสุดของ Google) — เลือกได้ทั้ง Express และ Merge · Nano Banana Pro จะถูก Google ถอด 22 ธ.ค. แนะนำสลับมาใช้ Nano Banana 3",
+  "latest": "0.8.32",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.32/PD-Auto-Footage-v0.8.32-protected.zip",
+  "changelog": "🔐 แก้ Express เจนไม่ได้ \"grecaptcha.enterprise not ready\" — หน้า Flow เพิ่มระบบความปลอดภัยใหม่ (CSP/Trusted Types) ทำให้โหลด reCAPTCHA ไม่ขึ้น · ตอนนี้โหลดตามกติกาใหม่แล้ว เจนได้ปกติ",
   "versions": [
+    {
+      "version": "0.8.32",
+      "date": "2026-12-22",
+      "changelog": "🔐 แก้ Express เจนไม่ได้ \"grecaptcha.enterprise not ready\" — หน้า Flow เพิ่มระบบความปลอดภัยใหม่ (CSP/Trusted Types) ทำให้โหลด reCAPTCHA ไม่ขึ้น · ตอนนี้โหลดตามกติกาใหม่แล้ว เจนได้ปกติ",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.32/PD-Auto-Footage-v0.8.32-protected.zip"
+    },
     {
       "version": "0.8.31",
       "date": "2026-12-17",
@@ -212,5 +218,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-12-17"
+  "releaseDate": "2026-12-22"
 }
