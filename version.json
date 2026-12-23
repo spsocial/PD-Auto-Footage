@@ -1,8 +1,14 @@
 {
-  "latest": "0.8.33",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.33/PD-Auto-Footage-v0.8.33-protected.zip",
-  "changelog": "🍌 แก้สร้างภาพเฟลทุกรอบ \"code 3\" เมื่อเลือก Nano Banana Pro — Google ถอดโมเดลนี้แล้ว · ตอนนี้สลับไป Nano Banana 2.1 ให้อัตโนมัติ",
+  "latest": "0.8.34",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.34/PD-Auto-Footage-v0.8.34-protected.zip",
+  "changelog": "🤖 แก้บางคลิปโพสต์ TikTok แล้วไม่ติดป้าย \"เนื้อหาที่สร้างโดย AI\" (โดน TikTok แจ้ง \"เนื้อหา AI ที่ไม่ได้ติดป้าย\") — ตอนนี้หาสวิตช์ซ้ำ 3 รอบ + ตรวจว่าเปิดติดจริง + เช็คซ้ำก่อนกดโพสต์",
   "versions": [
+    {
+      "version": "0.8.34",
+      "date": "2026-12-24",
+      "changelog": "🤖 แก้บางคลิปโพสต์ TikTok แล้วไม่ติดป้าย \"เนื้อหาที่สร้างโดย AI\" (โดน TikTok แจ้ง \"เนื้อหา AI ที่ไม่ได้ติดป้าย\") — ตอนนี้หาสวิตช์ซ้ำ 3 รอบ + ตรวจว่าเปิดติดจริง + เช็คซ้ำก่อนกดโพสต์",
+      "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.34/PD-Auto-Footage-v0.8.34-protected.zip"
+    },
     {
       "version": "0.8.33",
       "date": "2026-12-23",
@@ -224,5 +230,5 @@
       "note": "เปิดตัว: Merge Mode, ซับ 13 ฟอนต์, การ์ดสรุป, license lock"
     }
   ],
-  "releaseDate": "2026-12-23"
+  "releaseDate": "2026-12-24"
 }
