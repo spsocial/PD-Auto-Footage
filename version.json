@@ -1,7 +1,7 @@
 {
-  "latest": "0.8.34",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.34/PD-Auto-Footage-v0.8.34-protected.zip",
-  "changelog": "🤖 แก้บางคลิปโพสต์ TikTok แล้วไม่ติดป้าย \"เนื้อหาที่สร้างโดย AI\" (โดน TikTok แจ้ง \"เนื้อหา AI ที่ไม่ได้ติดป้าย\") — ตอนนี้หาสวิตช์ซ้ำ 3 รอบ + ตรวจว่าเปิดติดจริง + เช็คซ้ำก่อนกดโพสต์",
+  "latest": "0.8.35",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.35/PD-Auto-Footage-v0.8.35-protected.zip",
+  "changelog": "🩺 Flow: ถ้าขึ้น \"ไม่พบ token SNlM0e\" ตอนนี้ข้อความจะบอกว่าหน้าต่าง Flow ค้างหน้าไหน และเตือนเมื่อโปรไฟล์โครมนั้นยังไม่ได้ล็อกอิน Google (Flow ที่ไม่ล็อกอินจะเด้งไปหน้าแนะนำ ทำให้เจนไม่ได้)",
   "versions": [
     {
       "version": "0.8.34",
