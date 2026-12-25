@@ -1,7 +1,7 @@
 {
-  "latest": "0.8.35",
-  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.35/PD-Auto-Footage-v0.8.35-protected.zip",
-  "changelog": "🩺 Flow: ถ้าขึ้น \"ไม่พบ token SNlM0e\" ตอนนี้ข้อความจะบอกว่าหน้าต่าง Flow ค้างหน้าไหน และเตือนเมื่อโปรไฟล์โครมนั้นยังไม่ได้ล็อกอิน Google (Flow ที่ไม่ล็อกอินจะเด้งไปหน้าแนะนำ ทำให้เจนไม่ได้)",
+  "latest": "0.8.36",
+  "downloadUrl": "https://github.com/spsocial/PD-Auto-Footage/releases/download/v0.8.36/PD-Auto-Footage-v0.8.36-protected.zip",
+  "changelog": "🧒 เจนวิดีโอสินค้าเด็กแล้วเฟล — Google บล็อกภาพที่มีเด็ก (PUBLIC_ERROR_MINOR) · ตอนนี้หยุดทันทีไม่ลองซ้ำเสียเวลา + บอกสาเหตุจริงและวิธีเลี่ยง",
   "versions": [
     {
       "version": "0.8.34",
